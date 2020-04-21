@@ -1,1 +1,1 @@
-Welcome to the stardew-valley-deluxe-hats-mod wiki!
+Welcome to the Deluxe Hats wiki!

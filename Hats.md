@@ -1,0 +1,77 @@
+# Welcome to the Deluxe Hats wiki!
+
+Name | Effect | Duration
+--- | --- | ---:
+Cowboy Hat | Not Implemented | N/A
+Bowler Hat | Not Implemented | N/A
+Top Hat | Not Implemented | N/A
+Sombrero | Not Implemented | N/A
+Straw Hat | When waking up with this hat on gain Dawn Farming Buff: +3 Farming, +50 Max Stamina | Dawn
+Official Cap | Not Implemented | N/A
+Blue Bonnet | Not Implemented | N/A
+Plum Chapeau | Not Implemented | N/A
+Skeleton Mask | Not Implemented | N/A
+Goblin Mask | Not Implemented | N/A
+Chicken Mask | Not Implemented | N/A
+Earmuffs | Not Implemented | N/A
+Delicate Bow | Not Implemented | N/A
+Tropiclip | Not Implemented | N/A
+Butterfly Bow | Spawns Butterflies while you are outside. NPC's in the same outdoor area as the player will gain 5 friendship every 7 seconds.  | N/A
+Hunter's Cap | Not Implemented | N/A
+Trucker Hat | Not Implemented | N/A
+Sailor's Cap | When tipsy gain the Drunken Sailor Buff: +10 Attack | while tipsy
+Good Ol' Cap | Not Implemented | N/A
+Fedora | Not Implemented | N/A
+Cool Cap | Not Implemented | N/A
+Lucky Bow | Not Implemented | N/A
+Polka Bow | Not Implemented | N/A
+Gnome's Cap | Not Implemented | N/A
+Eye Patch | Not Implemented | N/A
+Santa Hat | Not Implemented | N/A
+Tiara | Not Implemented | N/A
+Hard Hat | Not Implemented | N/A
+Sou'wester | Not Implemented | N/A
+Daisy | Not Implemented | N/A
+Watermelon Band | Not Implemented | N/A
+Mouse Ears | Not Implemented | N/A
+Cat Ears | When hit the player will meow and gain Skittish Kitty buff: +3 Speed | Skittish Kitty: 1.5s
+Cowgal Hat | Not Implemented | N/A
+Cowpoke Hat | Not Implemented | N/A
+Archer's Cap | Shots from slingshot deal more damage the further they travel. | N/A
+Panda | Not Implemented | N/A
+Blue Cowboy Hat | Not Implemented | N/A
+Red Cowboy Hat | Not Implemented | N/A
+Cone Hat | Not Implemented | N/A
+Living Hat | Not Implemented | N/A
+Emily's Magic Hat | Not Implemented | N/A
+Mushroom Cap | Not Implemented | N/A
+Dinosaur Hat | Not Implemented | N/A
+Totem Mask | Chance not to consume totem on use. | N/A
+Logo Cap | Not Implemented | N/A
+Wearable Dwarf Helm | When entering a new level in a mine gain Mad Dwarf King buff: +4 Mining, +2 Speed, +1 Attack. The player can understand Dwarves. | 7s
+Fashion Hat | Not Implemented | N/A
+Pumpkin Mask | Spawns a horse and mounts it. The horse will disappear when the play unmounts it.  | N/A
+Hair Bone | Not Implemented | N/A
+Knight's Helmet | Gain +10 armour and +4 resistance | N/A
+Squire's Helmet | Gain +6 armour and +4 attack | N/A
+Spotted Headscarf | Not Implemented | N/A
+Beanie | Not Implemented | N/A
+Floppy Beanie | Not Implemented | N/A
+Fishing Hat | Not Implemented | N/A
+Blobfish Mask | Not Implemented | N/A
+Party Hat | Not Implemented | N/A
+Arcane Hat | Random chance to delay time. Chance Increases with daily luck. | N/A
+Chef Hat | Double the buff from eating food. | N/A
+Pirate Hat | 2x more likely to find treasure while fishing | N/A
+Flat Topped Hat | Not Implemented | N/A
+Elegant Turban | Not Implemented | N/A
+White Turban | Not Implemented | N/A
+Garbage Hat | Not Implemented | N/A
+Golden Mask | Not Implemented | N/A
+Propeller Hat | Not Implemented | N/A
+Bridal Veil | Not Implemented | N/A
+Witch Hat | Not Implemented | N/A
+Copper Pan | Not Implemented | N/A
+Green Turban | Not Implemented | N/A
+Magic Cowboy Hat | Not Implemented | N/A
+Magic Turban | Not Implemented | N/A

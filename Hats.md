@@ -1,5 +1,3 @@
-# Welcome to the Deluxe Hats wiki!
-
 Name | Effect | Duration
 --- | --- | ---:
 Cowboy Hat | Not Implemented | N/A

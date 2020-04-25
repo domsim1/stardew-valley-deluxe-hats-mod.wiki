@@ -14,7 +14,7 @@ Chicken Mask | Not Implemented | N/A
 Earmuffs | Not Implemented | N/A
 Delicate Bow | Not Implemented | N/A
 Tropiclip | Not Implemented | N/A
-Butterfly Bow | Spawns Butterflies while you are outside. NPC's in the same outdoor area as the player will gain 5 friendship every 7 seconds.  | N/A
+Butterfly Bow | Spawns Butterflies while you are outside. NPC's in the same outdoor area as the player will gain 5 friendship every 7 seconds. | N/A
 Hunter's Cap | Not Implemented | N/A
 Trucker Hat | Not Implemented | N/A
 Sailor's Cap | When tipsy gain the Drunken Sailor Buff: +10 Attack | while tipsy
@@ -27,7 +27,7 @@ Gnome's Cap | Not Implemented | N/A
 Eye Patch | Not Implemented | N/A
 Santa Hat | Not Implemented | N/A
 Tiara | When sleeping increase chance for fairy farm event. | N/A
-Hard Hat | Not Implemented | N/A
+Hard Hat | Reduce damage done by flying monsters by 25%. | N/A
 Sou'wester | Not Implemented | N/A
 Daisy | Not Implemented | N/A
 Watermelon Band | Not Implemented | N/A
@@ -57,7 +57,7 @@ Beanie | Not Implemented | N/A
 Floppy Beanie | Not Implemented | N/A
 Fishing Hat | Not Implemented | N/A
 Blobfish Mask | Not Implemented | N/A
-Party Hat | Not Implemented | N/A
+Party Hat | Gifts given on a birthday give even more friendship. | N/A
 Arcane Hat | Random chance to delay time. Chance Increases with daily luck. | N/A
 Chef Hat | Double the buff from eating food. | N/A
 Pirate Hat | 2x more likely to find treasure while fishing | N/A

@@ -4,7 +4,7 @@ Cowboy Hat | Not Implemented | N/A
 Bowler Hat | Not Implemented | N/A
 Top Hat | Not Implemented | N/A
 Sombrero | Not Implemented | N/A
-Straw Hat | When waking up with this hat on gain Dawn Farming Buff: +3 Farming, +50 Max Stamina | Dawn
+Straw Hat | When time is dawn, gain Dawn Farming Buff: +3 Farming | Dawn (6:00-9:30)
 Official Cap | Not Implemented | N/A
 Blue Bonnet | Not Implemented | N/A
 Plum Chapeau | Not Implemented | N/A
@@ -26,7 +26,7 @@ Polka Bow | Not Implemented | N/A
 Gnome's Cap | Not Implemented | N/A
 Eye Patch | Not Implemented | N/A
 Santa Hat | Not Implemented | N/A
-Tiara | Not Implemented | N/A
+Tiara | When sleeping increase chance for fairy farm event. | N/A
 Hard Hat | Not Implemented | N/A
 Sou'wester | Not Implemented | N/A
 Daisy | Not Implemented | N/A
@@ -68,7 +68,7 @@ Garbage Hat | Not Implemented | N/A
 Golden Mask | Not Implemented | N/A
 Propeller Hat | Not Implemented | N/A
 Bridal Veil | Not Implemented | N/A
-Witch Hat | Not Implemented | N/A
+Witch Hat | When sleeping increase chance for witch farm event. | N/A
 Copper Pan | Not Implemented | N/A
 Green Turban | Not Implemented | N/A
 Magic Cowboy Hat | Not Implemented | N/A

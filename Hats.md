@@ -65,7 +65,7 @@ Flat Topped Hat | Not Implemented | N/A
 Elegant Turban | Not Implemented | N/A
 White Turban | Not Implemented | N/A
 Garbage Hat | Not Implemented | N/A
-Golden Mask | Not Implemented | N/A
+Golden Mask | Damage enemies near the player every 3 seconds, the damage can kill mummies. | N/A
 Propeller Hat | Not Implemented | N/A
 Bridal Veil | Not Implemented | N/A
 Witch Hat | When sleeping increase chance for witch farm event. | N/A

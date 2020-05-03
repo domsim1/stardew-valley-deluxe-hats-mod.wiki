@@ -5,7 +5,7 @@ Bowler Hat | Not Implemented | N/A
 Top Hat | Not Implemented | N/A
 Sombrero | Not Implemented | N/A
 Straw Hat | When time is dawn, gain Dawn Farming Buff: +3 Farming | Dawn 6:00-9:30
-Official Cap | Not Implemented | N/A
+Official Cap | While on the Beach gain "Ol' Mariner" Buff: +2 Fishing | While on Beach
 Blue Bonnet | Not Implemented | N/A
 Plum Chapeau | Not Implemented | N/A
 Skeleton Mask | Not Implemented | N/A
@@ -17,9 +17,9 @@ Tropiclip | Not Implemented | N/A
 Butterfly Bow | Spawns Butterflies while you are outside. NPC's in the same outdoor area as the player will gain 5 friendship every 7 seconds. | N/A
 Hunter's Cap | Not Implemented | N/A
 Trucker Hat | Not Implemented | N/A
-Sailor's Cap | When tipsy gain the Drunken Sailor Buff: +10 Attack | while tipsy
+Sailor's Cap | When tipsy gain the Drunken Sailor Buff: +10 Attack | While tipsy
 Good Ol' Cap | Not Implemented | N/A
-Fedora | Not Implemented | N/A
+Fedora | When in Mines or Skull Cavern gain the "Fortune and glory, kid." Buff: +2 Luck | While in Mine or Skull Cavern
 Cool Cap | Not Implemented | N/A
 Lucky Bow | Not Implemented | N/A
 Polka Bow | Not Implemented | N/A
@@ -28,7 +28,7 @@ Eye Patch | Not Implemented | N/A
 Santa Hat | Not Implemented | N/A
 Tiara | When sleeping increase chance for fairy farm event. | N/A
 Hard Hat | Reduce damage done by flying monsters by 25%. | N/A
-Sou'wester | Not Implemented | N/A
+Sou'wester | While outside in the rain, gain the "Fishing in the Rain" Buff: +4 Fishing | While outside in the rain
 Daisy | Not Implemented | N/A
 Watermelon Band | Not Implemented | N/A
 Mouse Ears | Not Implemented | N/A
@@ -55,7 +55,7 @@ Squire's Helmet | Gain +6 armour and +4 attack | N/A
 Spotted Headscarf | Not Implemented | N/A
 Beanie | Not Implemented | N/A
 Floppy Beanie | Not Implemented | N/A
-Fishing Hat | Not Implemented | N/A
+Fishing Hat | While outside and not on the beach get the "Shaded" Buff: +2 Fishing | While outside (excluding beach)
 Blobfish Mask | Not Implemented | N/A
 Party Hat | Gifts given on a birthday give even more friendship. | N/A
 Arcane Hat | Random chance to delay time. Chance Increases with daily luck. | N/A

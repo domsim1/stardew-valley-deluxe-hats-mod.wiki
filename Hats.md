@@ -4,7 +4,7 @@ Cowboy Hat | Not Implemented | N/A
 Bowler Hat | Not Implemented | N/A
 Top Hat | Not Implemented | N/A
 Sombrero | Not Implemented | N/A
-Straw Hat | When time is dawn, gain Dawn Farming Buff: +3 Farming | Dawn 6:00-9:30
+Straw Hat | When time is dawn and it's not raining, gain Dawn Farming Buff: +3 Farming | Dawn 6:00-9:30
 Official Cap | While on the Beach gain "Ol' Mariner" Buff: +2 Fishing | While on Beach
 Blue Bonnet | Not Implemented | N/A
 Plum Chapeau | Not Implemented | N/A

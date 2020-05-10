@@ -46,7 +46,7 @@ Mushroom Cap | Not Implemented | N/A
 Dinosaur Hat | Not Implemented | N/A
 Totem Mask | Chance not to consume totem on use. | N/A
 Logo Cap | Not Implemented | N/A
-Wearable Dwarf Helm | When entering a new level in a mine gain Mad Dwarf King buff: +4 Mining, +2 Speed, +1 Attack. The player can understand Dwarves. | 7s
+Wearable Dwarf Helm | When entering a new level in a mine gain Mad Dwarf King buff: +4 Mining, +2 Speed, +1 Attack. The player can understand Dwarves. | 21.5s
 Fashion Hat | Not Implemented | N/A
 Pumpkin Mask | Spawns a horse and mounts it. The horse will disappear when the play unmounts it.  | N/A
 Hair Bone | Not Implemented | N/A

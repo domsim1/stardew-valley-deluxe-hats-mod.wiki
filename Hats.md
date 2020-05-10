@@ -1,6 +1,6 @@
 Name | Effect | Duration
 --- | --- | ---:
-Cowboy Hat | Not Implemented | N/A
+Cowboy Hat | While riding the horse gain the Buckeroo Buff:\n+2 Speed | While riding the horse
 Bowler Hat | Not Implemented | N/A
 Top Hat | Not Implemented | N/A
 Sombrero | Not Implemented | N/A
@@ -33,7 +33,7 @@ Daisy | Not Implemented | N/A
 Watermelon Band | Not Implemented | N/A
 Mouse Ears | Not Implemented | N/A
 Cat Ears | When hit the player will meow and gain Skittish Kitty buff: +3 Speed | Skittish Kitty: 1.5s
-Cowgal Hat | Not Implemented | N/A
+Cowgal Hat | While riding the horse gain the Buckeroo Buff:\n+2 Speed | While riding the horse
 Cowpoke Hat | Not Implemented | N/A
 Archer's Cap | Shots from slingshot deal more damage the further they travel. | N/A
 Panda | Not Implemented | N/A

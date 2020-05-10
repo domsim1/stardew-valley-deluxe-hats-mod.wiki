@@ -53,7 +53,7 @@ Hair Bone | Not Implemented | N/A
 Knight's Helmet | Gain +10 armour and +4 resistance | N/A
 Squire's Helmet | Gain +6 armour and +4 attack | N/A
 Spotted Headscarf | Not Implemented | N/A
-Beanie | Not Implemented | N/A
+Beanie | Monsters have a greater chance of dropping loot. | N/A
 Floppy Beanie | Not Implemented | N/A
 Fishing Hat | While outside and not on the beach get the "Shaded" Buff: +2 Fishing | While outside (excluding beach)
 Blobfish Mask | Not Implemented | N/A

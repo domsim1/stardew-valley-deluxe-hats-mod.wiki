@@ -8,11 +8,11 @@ Straw Hat | When time is dawn and it's not raining, gain Dawn Farming Buff: +3 F
 Official Cap | While on the Beach gain "Ol' Mariner" Buff: +2 Fishing | While on Beach
 Blue Bonnet | Not Implemented | N/A
 Plum Chapeau | Not Implemented | N/A
-Skeleton Mask | Not Implemented | N/A
+Skeleton Mask | Shoot out bones when you get hit that deal 40 damage on impact. | N/A
 Goblin Mask | Not Implemented | N/A
 Chicken Mask | Not Implemented | N/A
 Earmuffs | Not Implemented | N/A
-Delicate Bow | Not Implemented | N/A
+Delicate Bow | Sparkles inside! People in the same inside area as you will gain 5 friendship every 7 seconds. | While inside
 Tropiclip | Not Implemented | N/A
 Butterfly Bow | Spawns Butterflies while you are outside. NPC's in the same outdoor area as the player will gain 5 friendship every 7 seconds. | N/A
 Hunter's Cap | Not Implemented | N/A
@@ -21,7 +21,7 @@ Sailor's Cap | When tipsy gain the Drunken Sailor Buff: +10 Attack | While tipsy
 Good Ol' Cap | Not Implemented | N/A
 Fedora | When in Mines or Skull Cavern gain the "Fortune and glory, kid." Buff: +2 Luck | While in Mine or Skull Cavern
 Cool Cap | Not Implemented | N/A
-Lucky Bow | Not Implemented | N/A
+Lucky Bow | Gain Lucky charm Buff:\n+1 Luck | always
 Polka Bow | Not Implemented | N/A
 Gnome's Cap | Not Implemented | N/A
 Eye Patch | Not Implemented | N/A
